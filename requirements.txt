@@ -1,0 +1,6 @@
+agno
+groq
+gradio
+python-dotenv
+sqlalchemy
+pandas
